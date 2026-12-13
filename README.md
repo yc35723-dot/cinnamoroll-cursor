@@ -4,9 +4,9 @@
 
 ## 使用方式
 - 安裝完或是解除安裝完一定要登出，尺寸才會正確
-- 安裝(想試試看別的大小可以直接再運行一次這個腳本)
+- 安裝(想試試看別的大小可以直接再運行一次這個腳本) 影片如下
 https://github.com/user-attachments/assets/4928a0ae-c446-4f8a-a716-befe05aa3dba
--解除安裝(恢復原來樣式)
+- 解除安裝(恢復原來樣式) 影片如下
 https://github.com/user-attachments/assets/9a14ec18-a5a9-4ed3-b003-3432131460da
 
 
